@@ -1,0 +1,19 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "robotto", sans-serif;
+}
+html, body{
+    background-color: #8e44ad;
+}
+
+h1{
+    text-align: center;
+    margin-block: 40px;
+    font-size: 54px;
+}
+p{
+    text-align: center;
+}
+

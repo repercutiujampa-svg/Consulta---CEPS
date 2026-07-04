@@ -1,8 +1,8 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 
 <head>
-    //fontes do google
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
@@ -11,17 +11,29 @@
     <!-- css animate -->
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
     <title>Consulta CEP</title>
+
+    <link rel = "stylesheet" href="style.css"
 </head>
 
-
 <body>
+    <h1 data-aos="fade-up">Consulta CEP</h1>
+    <p data-aos="fade-up" data-aos-duration="1100">Digite o CEP desejado para buscar as informações do local. Evite usar traços e pontos ou qualquer caracter especial.</p>
+
+    <div class="busca"></div>
+  <label for="cep">CEP</label>
+    <input type="text" class="cep-input" id="cep">
+    <button class= "cep-button" >Buscar</button>
+    <div class="resultado"></div>
+
+
+
     <!-- script do aos animate -->
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
 
 
 <!-- inicialização ao aos animate -->
     <script>
-  AOS.init();
+  AOS.init();GPUInternalError
 </script>
 
 
